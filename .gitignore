@@ -1,0 +1,11 @@
+# Hardware specific - contains UUIDs and hardware details
+modules/hardware-configuration.nix
+
+# Nix build artifacts
+result
+result-*
+
+# Any secrets
+*.key
+*.pem
+secrets/
