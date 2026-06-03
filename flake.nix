@@ -4,7 +4,7 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     home-manager = {
-      url = "github:nix-community/home-manager/master";  # or release-25.05
+      url = "github:nix-community/home-manager/release-26.05";  # or release-25.05
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -17,7 +17,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     anifetch = {
-      url = "github:Notenlish/anifetch";
+      url = "github:tickreyiz/anifetch";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     assistant = {

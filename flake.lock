@@ -7,15 +7,15 @@
         ]
       },
       "locked": {
-        "lastModified": 1779356129,
-        "narHash": "sha256-i473eAc1dT3XilXsHBYI6uFtEy2B/NOVi7SfLlCNMtA=",
-        "owner": "Notenlish",
+        "lastModified": 1780427166,
+        "narHash": "sha256-DzEd8oTbenqsO0qyt59yYWcfy+i9o3VVzE9/OFn8JrE=",
+        "owner": "tickreyiz",
         "repo": "anifetch",
-        "rev": "0134bee7163a6af8756088927c94196f8bad0305",
+        "rev": "57b0531e02da138b825b2b0f92c60ddb81bb63c9",
         "type": "github"
       },
       "original": {
-        "owner": "Notenlish",
+        "owner": "tickreyiz",
         "repo": "anifetch",
         "type": "github"
       }
@@ -46,11 +46,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1779982927,
-        "narHash": "sha256-UQLQiakB3Eb7uqbTyruGhgWE71C9AVpuIhjkrZOQa/0=",
+        "lastModified": 1780202106,
+        "narHash": "sha256-kHxlZkZvAmrtEgciNOfKx20sBEr3+iN4f4HabXsegLo=",
         "owner": "AvengeMedia",
         "repo": "DankMaterialShell",
-        "rev": "53936d7034c2a53844d941b19fcb4a29c41aa11b",
+        "rev": "2ca2bc5fb8e7dd69722d6c36637401f30328e333",
         "type": "github"
       },
       "original": {
@@ -100,16 +100,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1779969295,
-        "narHash": "sha256-HwIJ3tOcwSMiV75L7KqJXciXR9UfT+d7rwOZMX7cTnA=",
+        "lastModified": 1779726825,
+        "narHash": "sha256-RUkMrREjKDQrA+dA9+xZviGAxM5W1aVdyOr/bSYpHrE=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "61e2c9659324181e0f0ed911958c536333b1d4f6",
+        "rev": "b179bde238977f7d4454fc770b1a727eaf55111c",
         "type": "github"
       },
       "original": {
         "owner": "nix-community",
-        "ref": "master",
+        "ref": "release-26.05",
         "repo": "home-manager",
         "type": "github"
       }

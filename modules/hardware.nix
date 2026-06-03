@@ -2,7 +2,7 @@
 
 {
   # ── Kernel ────────────────────────────────────────────────────────────────
-  boot.kernelPackages = pkgs.linuxPackages_latest;
+  boot.kernelPackages = pkgs.linuxKernel.packages.linux_zen;
 
   boot.extraModulePackages = with config.boot.kernelPackages; [
     v4l2loopback.out

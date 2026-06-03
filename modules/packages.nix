@@ -137,7 +137,7 @@ in
     # Custom / flake inputs
     inputs.dms.packages.${pkgs.system}.default
     inputs.quickshell.packages.${pkgs.system}.default
-    inputs.assistant.packages.${pkgs.system}.default
+    inputs.anifetch.packages.${pkgs.system}.default
 
     # Other
     dgop
