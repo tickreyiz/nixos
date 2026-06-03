@@ -6,7 +6,6 @@
 
   # ── System services ───────────────────────────────────────────────────────
   services.upower.enable = true;
-  services.flatpak.enable = true;
 
 
   # ── Programs ──────────────────────────────────────────────────────────────

@@ -7,7 +7,6 @@
       url = "github:nix-community/home-manager/release-26.05";  # or release-25.05
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
     quickshell = {
       url = "github:quickshell-mirror/quickshell";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -20,8 +19,8 @@
       url = "github:tickreyiz/anifetch";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    assistant = {
-      url = "/home/yusuf/Projects/empty/";
+    nix-flatpak = {
+      url = "github:gmodena/nix-flatpak/?ref=latest";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
@@ -39,6 +38,7 @@
         ./configuration.nix
         # 1. Import the Home Manager NixOS extension module
         home-manager.nixosModules.home-manager
+	nix-flatpak.nixosModules.nix-flatpak
 
         # 2. Tell Home Manager to load your home.nix file for your user
         {

@@ -26,6 +26,19 @@ in
     nerd-fonts.droid-sans-mono
     material-icons
   ];
+  
+  services.flatpak.enable = true;
+  services.flatpak.packages = [
+      "com.modrinth.ModrinthApp"
+      "com.protonvpn.www"
+      "com.usebottles.bottles"
+      "io.mrarm.mcpelauncher"
+      "org.vinegarhq.Sober"
+      "org.vinegarhq.Vinegar"
+    ];
+  services.flatpak.update.onActivation = true;
+  services.flatpak.uninstallUnmanaged = true;
+
 
   environment.systemPackages = with pkgs; [
 
