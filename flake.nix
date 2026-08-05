@@ -21,11 +21,13 @@
     };
     nix-flatpak = {
       url = "github:gmodena/nix-flatpak/?ref=latest";
-      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    stylix = {
+      url = "github:nix-community/stylix/pull/2337/head";
     };
   };
 
-  outputs = { self, nixpkgs, anifetch, home-manager, nix-flatpak, ... }@inputs:
+  outputs = { self, nixpkgs, anifetch, home-manager, nix-flatpak, dms, stylix, ... }@inputs:
   let
     system = "x86_64-linux";
     pkgs = nixpkgs.legacyPackages.${system};
@@ -39,6 +41,8 @@
         # 1. Import the Home Manager NixOS extension module
         home-manager.nixosModules.home-manager
 	nix-flatpak.nixosModules.nix-flatpak
+	inputs.dms.nixosModules.greeter
+	inputs.stylix.nixosModules.stylix
 
         # 2. Tell Home Manager to load your home.nix file for your user
         {
